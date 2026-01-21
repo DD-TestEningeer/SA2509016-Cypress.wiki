@@ -1,8 +1,4 @@
-Welcome to the SA2509016-Cypress wiki!
-
-
-
-# 📘 Cypress Locator Strategies – Complete Documentation
+# 📘 1) Cypress Locator Strategies
 
 **Topic:** Locators & Strategies for Web Automation in Cypress
 
